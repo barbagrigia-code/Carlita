@@ -86,4 +86,4 @@ Carlita is a free project. It currently has no paid features or subscriptions.
 
 ## Contact
 
-[CONTACT_EMAIL]
+carlita.project@proton.me
